@@ -1,4 +1,4 @@
-# CarDrop Code — selected samples
+# CarDrop Code - selected samples
 
 This public repository contains a deliberately limited selection of source files from CarDrop Desktop, created by Andrea Kuliberda. It is a code showcase, not the complete application and not a standalone build.
 
