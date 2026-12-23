@@ -1,0 +1,39 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="HeaderSubtitle">Muzyka w samochodzie. Bez kabli.</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="ActiveServer">AKTYWNY</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="LibraryTitle">Twoja biblioteka</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="LibrarySubtitle">Dodaj muzykę, którą chcesz mieć pod ręką w trasie.</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="AddFiles">+  Dodaj pliki</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="ChooseFolder">Wybierz folder</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="ClearList">Wyczyść listę</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="DropPrompt">Przeciągnij utwory lub folder tutaj</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="Remove">Usuń</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="EmptyTitle">Twoja lista jest pusta</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="EmptySubtitle">Dodaj utwory lub upuść je tutaj.</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="ConnectTitle">Połącz telefon lub tablet</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="ConnectSubtitle">Zeskanuj kod aparatem telefonu lub tabletu. Oba urządzenia muszą być w tej samej sieci.</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="ServerAddress">ADRES SERWERA</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="CopyAddress">Kopiuj</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="PinLabel">KOD PIN</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="CreatedBy">Created by Andrea Kuliberda</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="FileDialogTitle">Wybierz pliki audio</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="AudioFilter">Pliki audio|*.mp3;*.flac;*.wav;*.m4a;*.ogg|Wszystkie pliki|*.*</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="FolderDialogTitle">Wybierz folder z muzyką</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="StatusStarting">Uruchamianie serwera...</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="StatusActive">Serwer działa. Połącz telefon z tą samą siecią Wi-Fi lub hotspotem.</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="StatusNoFiles">Nie znaleziono nowych plików audio w obsługiwanym formacie.</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="StatusAdded">Dodano {0} plików audio. Telefon może już pobierać muzykę.</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="StatusReadError">Nie można odczytać wybranych plików lub folderów: {0}</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="StatusRemoved">Usunięto „{0}” z udostępnionej listy.</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="StatusCleared">Wyczyszczono listę utworów.</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="StatusCopied">Skopiowano adres serwera do schowka.</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="StatusServerError">Nie udało się uruchomić serwera HTTP: {0}</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="TrackCount">UTWORY: {0}</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="TrackColumn">UTWÓR</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="FormatColumn">FORMAT</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="SizeColumn">ROZMIAR</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="TimeColumn">CZAS</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="FooterServerInactive">Serwer nieaktywny</system:String>
+    <system:String xmlns:system="clr-namespace:System;assembly=mscorlib" x:Key="FooterServerActive">Serwer aktywny na porcie {0}</system:String>
+</ResourceDictionary>
