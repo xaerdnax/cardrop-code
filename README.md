@@ -1,14 +1,17 @@
-# CarDrop Code - selected samples
+# CarDrop Desktop — Selected Code Samples
 
-This public repository contains a deliberately limited selection of source files from CarDrop Desktop, created by Andrea Kuliberda. It is a code showcase, not the complete application and not a standalone build.
+This repository showcases a few hand-picked source files from **CarDrop Desktop**, my personal .NET 8 / WPF application for transferring audio files from a Windows PC to a car head-unit over local Wi-Fi (using QR code pairing and on-the-fly ZIP streaming).
 
-## Included
+Rather than publishing the entire codebase, I put together these excerpts to show how I structure WPF localization and UI helpers.
 
-- Polish and English UI resource dictionaries and their language-switching helper.
-- A small WPF command helper.
+### Included in this showcase
+- **Dynamic Bilingual Support (`PL` / `EN`):** XAML `ResourceDictionary` files and the helper logic responsible for switching languages at runtime without restarting the app.
+- **MVVM Utilities:** A clean, reusable `ICommand` helper for WPF bindings.
 
-## Not included
+### Intentionally omitted
+- Embedded Kestrel HTTP server & local network discovery
+- PIN verification and session handling
+- In-memory streaming ZIP transfer and main ViewModels
+- Compiled `.exe` releases
 
-The desktop application's server, PIN/session handling, file-transfer implementation, main view model, release packages, and other source files are intentionally omitted.
-
-The included WPF files are excerpts from the larger .NET 8 Windows application and are not intended to build on their own. No separate open-source license is provided for this sample.
+*Note: Because these files are extracted directly from a larger desktop project, this repository is for code-reading purposes only and will not build as a standalone solution.*
