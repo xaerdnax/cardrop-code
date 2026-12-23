@@ -1,4 +1,4 @@
-# CarDrop Desktop — Selected Code Samples
+# CarDrop Desktop - Selected Code Samples
 
 This repository showcases a few hand-picked source files from **CarDrop Desktop**, my personal .NET 8 / WPF application for transferring audio files from a Windows PC to a car head-unit over local Wi-Fi (using QR code pairing and on-the-fly ZIP streaming).
 
